@@ -1,4 +1,4 @@
-,customer_id,first_name,last_name,gender,past_3_years_bike_related_purchases,DOB,job_title,job_industry_category,wealth_segment,deceased_indicator,owns_car,tenure,Age
+,customer_id,first_name,last_name,gender,past_3_years_bike_related_purchases,DOB,job_title,job_industry_category,wealth_segment,deceased_indicator,owns_car,tenure,age
 0,1,Laraine,Medendorp,Female,93,1953-10-12,Executive Secretary,Health,Mass Customer,N,Yes,11.0,72
 1,2,Eli,Bockman,Male,81,1980-12-16,Administrative Officer,Financial Services,Mass Customer,N,Yes,16.0,45
 2,3,Arlin,Dearle,Male,61,1954-01-20,Recruiting Manager,Property,Mass Customer,N,Yes,15.0,72
@@ -978,7 +978,7 @@
 1000,1001,Finley,Vost,Male,63,1979-08-27,Recruiter,Retail,Mass Customer,N,No,14.0,46
 1001,1002,Pacorro,De Clairmont,Male,65,1978-08-30,Business Systems Development Analyst,Missing,Mass Customer,N,Yes,18.0,47
 1002,1003,Mariann,O'Geaney,Female,35,1968-02-03,Paralegal,Financial Services,High Net Worth,N,No,18.0,58
-1003,1004,Colas,Pumfrett,Male,35,1975-07-09,Business Systems Development Analyst,IT,High Net Worth,N,No,22.0,50
+1003,1004,Colas,Pumfrett,Male,35,1975-07-09,Business Systems Development Analyst,IT,High Net Worth,N,No,22.0,51
 1004,1005,Kalila,Birtwistle,Female,94,1967-09-15,Design Engineer,IT,High Net Worth,N,Yes,8.0,58
 1005,1006,Norbert,Gotcher,Male,15,1977-08-10,Quality Control Specialist,Telecommunications,Affluent Customer,N,Yes,19.0,48
 1006,1007,Cord,Warriner,Male,58,1996-06-08,Missing,Retail,Mass Customer,N,No,5.0,30
@@ -1118,7 +1118,7 @@
 1143,1144,Damon,Phelip,Male,73,1996-12-12,Environmental Specialist,Health,High Net Worth,N,Yes,5.0,29
 1144,1145,Korella,Begin,Female,80,1965-09-26,Missing,Property,Mass Customer,N,Yes,14.0,60
 1145,1146,Hadleigh,Birley,Male,88,1992-08-31,Assistant Professor,Financial Services,High Net Worth,N,No,8.0,33
-1146,1147,Tate,Studholme,Male,71,1968-07-09,Health Coach II,Entertainment,High Net Worth,N,Yes,9.0,57
+1146,1147,Tate,Studholme,Male,71,1968-07-09,Health Coach II,Entertainment,High Net Worth,N,Yes,9.0,58
 1147,1148,Inigo,Ojeda,Male,60,1987-09-28,Statistician IV,Financial Services,High Net Worth,N,No,5.0,38
 1148,1149,Ki,Odo,Female,29,1967-09-30,Developer III,Missing,Affluent Customer,N,Yes,14.0,58
 1149,1150,Bernelle,Warwick,Female,64,1975-09-26,Information Systems Manager,Financial Services,Mass Customer,N,Yes,13.0,50
@@ -1831,7 +1831,7 @@
 1869,1870,Alikee,Sjollema,Female,24,1973-01-16,Graphic Designer,Missing,Affluent Customer,N,No,9.0,53
 1870,1871,Shayna,McQuin,Female,52,1994-01-23,Senior Cost Accountant,Financial Services,High Net Worth,N,Yes,8.0,32
 1871,1872,Leif,Feeney,Male,75,1973-05-28,Help Desk Technician,Manufacturing,Mass Customer,N,Yes,14.0,53
-1872,1873,Raul,Cabrer,Male,49,1992-07-09,General Manager,Manufacturing,Affluent Customer,N,Yes,4.0,33
+1872,1873,Raul,Cabrer,Male,49,1992-07-09,General Manager,Manufacturing,Affluent Customer,N,Yes,4.0,34
 1873,1874,Nickolai,McChesney,Male,17,1957-09-29,Missing,Argiculture,High Net Worth,N,Yes,7.0,68
 1874,1875,Amory,Bohler,Male,4,1959-01-11,Staff Scientist,Retail,High Net Worth,N,Yes,19.0,67
 1875,1876,Borden,Wooles,Male,16,1977-05-28,Recruiting Manager,Financial Services,Affluent Customer,N,No,21.0,49
@@ -2253,7 +2253,7 @@
 2301,2302,Loraine,Beamish,Female,43,1999-01-09,Mechanical Systems Engineer,Retail,Mass Customer,N,Yes,4.0,27
 2302,2303,Alair,Combe,Male,22,1993-04-13,Database Administrator IV,Retail,Mass Customer,N,Yes,4.0,33
 2303,2304,Shelia,Bellew,Female,65,1957-06-01,Missing,Missing,Mass Customer,N,Yes,11.0,69
-2304,2305,Aeriell,Greeding,Female,91,1984-07-09,Chief Design Engineer,Financial Services,Affluent Customer,N,Yes,13.0,41
+2304,2305,Aeriell,Greeding,Female,91,1984-07-09,Chief Design Engineer,Financial Services,Affluent Customer,N,Yes,13.0,42
 2305,2306,Hilary,Tregunna,Female,98,1960-04-19,Paralegal,Financial Services,High Net Worth,N,Yes,9.0,66
 2306,2307,Corina,Shadwick,Female,57,1978-06-28,Desktop Support Technician,Retail,High Net Worth,N,Yes,13.0,48
 2307,2308,Nancey,Hastie,Female,52,1963-03-19,Paralegal,Financial Services,Mass Customer,N,Yes,17.0,63
@@ -3341,7 +3341,7 @@
 3415,3416,Evanne,Bentote,Female,6,1976-01-18,Missing,Manufacturing,Mass Customer,N,Yes,11.0,50
 3416,3417,Deedee,Coxall,Female,91,1973-02-18,Social Worker,Health,Mass Customer,N,No,7.0,53
 3417,3418,Felipa,Paddingdon,Female,18,1959-12-31,Systems Administrator IV,Health,High Net Worth,N,No,19.0,66
-3418,3419,Felipa,Guslon,Female,13,1973-07-09,Information Systems Manager,Missing,Mass Customer,N,Yes,18.0,52
+3418,3419,Felipa,Guslon,Female,13,1973-07-09,Information Systems Manager,Missing,Mass Customer,N,Yes,18.0,53
 3419,3420,Norby,Elion,Male,96,1980-09-10,Financial Advisor,Financial Services,Mass Customer,N,Yes,19.0,45
 3420,3421,Ronalda,McGeechan,Female,60,1962-12-17,Computer Systems Analyst II,Health,Affluent Customer,N,Yes,18.0,63
 3421,3422,Lucine,Virgin,Female,38,1978-05-06,Professor,Manufacturing,Mass Customer,N,No,5.0,48
@@ -3533,7 +3533,7 @@
 3611,3612,Normand,Matous,Male,27,1979-11-27,Missing,IT,High Net Worth,N,No,15.0,46
 3612,3613,Fairfax,Pummery,Male,27,1972-04-21,Budget/Accounting Analyst II,Health,Mass Customer,N,Yes,9.0,54
 3613,3614,Berkie,Gimber,Male,59,1961-06-23,Environmental Specialist,Retail,Affluent Customer,N,Yes,18.0,65
-3614,3615,Junia,Napton,Female,63,1978-07-09,Safety Technician II,IT,Mass Customer,N,Yes,8.0,47
+3614,3615,Junia,Napton,Female,63,1978-07-09,Safety Technician II,IT,Mass Customer,N,Yes,8.0,48
 3615,3616,Vale,Dagnan,Male,42,2001-04-02,Product Engineer,Property,High Net Worth,N,No,2.0,25
 3616,3617,Jessa,Milnthorpe,Female,11,1990-05-06,Structural Analysis Engineer,Manufacturing,Mass Customer,N,Yes,3.0,36
 3617,3618,Evyn,Rouby,Male,2,1966-04-28,Statistician IV,Retail,Affluent Customer,N,Yes,19.0,60
